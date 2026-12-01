@@ -30,6 +30,7 @@
 研究與重現依現有LICENSE；商業使用另議書面授權。帶具體需求來找我，沈耀888π／許文耀；我依需求設計、交付對應函式契約與使用授權。私人核心、完整共用架構與商業函式庫不隨此Demo公開。
 
 ## 研究、驗證與版本入口
+- [〈Models Cannot Audit Models〉作者修訂全文（PDF，5 頁）](papers/GP3027/GP3027_Revised_Manuscript.pdf)，2026 年 11 月 17 日提交，11 月 20 日獲 MLPR 2026 錄取（GP3027）。[官網錄取紀錄與通知書](https://silentschool.studio/zh/research#gp3027)
 - [本版研究與邊界](docs/PIG-v04-PUBLIC-CANDIDATE.md)
 - [v0.3.0 發布](https://github.com/HIJO790401/SY-Semantic-Firewall-Function-Contract-Demo/releases/tag/v0.3.0)
 - [Hugging Face 展示](https://huggingface.co/spaces/Yao888pi/SY-Semantic-Firewall-Function-Contract-Demo)

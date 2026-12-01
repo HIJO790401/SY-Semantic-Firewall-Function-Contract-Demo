@@ -30,6 +30,7 @@ Cost comparison uses a separate set of 638 matched slots: B reduces output token
 Research and reproduction follow the existing LICENSE; commercial use requires separate written authorization. Bring concrete requirements to me, Shen-Yao 888π / Wen-Yao Hsu. I design and deliver corresponding function contracts with defined usage licenses. This Demo does not disclose my private core, complete shared architecture or commercial function library.
 
 ## Research, verification and version entrypoints
+- [*Models Cannot Audit Models* — revised author manuscript (PDF, 5 pages)](papers/GP3027/GP3027_Revised_Manuscript.pdf), submitted on 17 November 2026 and accepted by MLPR 2026 on 20 November (GP3027). [Acceptance record and official notice](https://silentschool.studio/en/research#gp3027)
 - [Current study and boundaries](docs/PIG-v04-PUBLIC-CANDIDATE.md)
 - [v0.3.0 release](https://github.com/HIJO790401/SY-Semantic-Firewall-Function-Contract-Demo/releases/tag/v0.3.0)
 - [Hugging Face demonstration](https://huggingface.co/spaces/Yao888pi/SY-Semantic-Firewall-Function-Contract-Demo)
